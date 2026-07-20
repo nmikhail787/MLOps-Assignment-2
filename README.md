@@ -93,6 +93,17 @@ notebook splits by a pre-computed shared `athlete_id` set, while
 seeded (42), size-matched (80/20) splits; only the row-selection mechanism
 differs.
 
+**RMSE by run** (color = feature version, fixed across both charts):
+
+![RMSE comparison across the 4 experiments](reports/figures/rmse_comparison.png)
+
+**Predicted vs. actual** for the best model (v2, 300 trees, depth 16) on the
+held-out test set — points hug the diagonal reasonably well, with the
+model tending to compress extreme low/high total_lift values toward the
+mean, typical of a random forest:
+
+![Predicted vs actual total_lift for the best model](reports/figures/predicted_vs_actual.png)
+
 ## Setup & reproduction
 
 ```bash
