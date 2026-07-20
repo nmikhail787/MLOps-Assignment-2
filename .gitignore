@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+/mlruns/
+feature_repo/data/*.db
+/data/
